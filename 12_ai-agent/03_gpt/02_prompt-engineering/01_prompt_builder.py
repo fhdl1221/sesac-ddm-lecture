@@ -22,7 +22,7 @@ def build_prompt(role, goal, audience, constraints, output_format):
     for contraint in constraints:
         lines.append(f"- {contraint}")
     # extend()는 넘겨준 목록의 항목을 하나씩 기존 리스트 끝에 추가한다
-    lines.extend("[출력 형식]", output_format)
+    lines.extend(["[출력 형식]", output_format])
     # join()은 문자열 사이에 구분자를 넣어 새 문자열을 만든다
     return "\n".join(lines)
 
