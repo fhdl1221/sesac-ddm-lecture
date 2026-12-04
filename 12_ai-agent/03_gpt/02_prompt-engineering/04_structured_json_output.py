@@ -70,7 +70,7 @@ def main():
         print("응답 검증 실패: ", error)
         return
     for item in items:
-        print(f"{item["id"]}: {item["sentiment"]} / {item["score"]}점")
+        print(f"{item['id']}: {item['sentiment']} / {item['score']}점")
         
 
 if __name__ == "__main__":
