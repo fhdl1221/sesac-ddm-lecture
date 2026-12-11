@@ -11,16 +11,17 @@ def main():
         path = DATA_DIR / filename
 
         document = Document(
-            page_content=path.read_text(encoding="utf-8")
-            metadat{"source": path.name}
+            page_content=path.read_text(encoding="utf-8"),
+            metadata={"source": path.name},
         )
+            
         documents.append(document)
         
         # loaded = TextLoader(str(DATA_DIR / filename), encoding="utf-8").load()
         # documents.extend(loaded)
 
     for document in documents:
-        document.metadata["source"] = Path(document.metadata["source"]).name()
+        document.metadata["source"] = Path(document.metadata["source"]).name
         print("타입:", type(document).__name__)
         print("출처:", document.metadata["source"])
         print("본문 앞부분:", document.page_content[:100])
